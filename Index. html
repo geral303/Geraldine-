@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planta Medicinal Diente de León</title>
+
+    <style>
+        body {
+            background-color: #5b238c;
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            line-height: 1.6;
+        }
+
+        h1 {
+            text-align: center;
+            color: #ffe082;
+            font-size: 35px;
+        }
+
+        h2 {
+            color: #ffdf80;
+            font-weight: bold;
+        }
+
+        .contenedor {
+            background-color: #7139a3;
+            padding: 20px;
+            border-radius: 15px;
+        }
+
+        img {
+            width: 300px;
+            max-width: 100%;
+            border-radius: 12px;
+            display: block;
+            margin: 15px auto;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <h1>🌼 Diente de León 🌼</h1>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Taraxacum_officinale_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-265.jpg"
+    alt="Planta diente de león">
+
+    <h2>1. ¿Qué es el diente de León?</h2>
+
+    <p>
+        El diente de león es una planta herbácea conocida científicamente
+        como Taraxacum officinale. Se caracteriza por sus flores amarillas
+        y sus hojas dentadas. Crece en jardines, campos y terrenos.
+    </p>
+
+    <h2>2. Características</h2>
+
+    <ul>
+        <li>Tiene flores de color amarillo.</li>
+        <li>Sus hojas son verdes y dentadas.</li>
+        <li>Puede alcanzar entre 5 y 40 centímetros de altura.</li>
+        <li>Sus semillas forman una esfera blanca que vuela con el viento.</li>
+        <li>Su raíz es larga y resistente.</li>
+    </ul>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Taraxacum_officinale_001.JPG"
+    alt="Flor amarilla de diente de león">
+
+    <h2>3. Propiedades y usos tradicionales</h2>
+
+    <p>
+        El diente de león se ha utilizado tradicionalmente en la medicina
+        natural. Sus hojas y raíces contienen diferentes compuestos vegetales,
+        como antioxidantes.
+    </p>
+
+    <ul>
+        <li>Se utiliza tradicionalmente en infusiones.</li>
+        <li>Sus hojas pueden consumirse como alimento.</li>
+        <li>Contiene vitaminas y minerales.</li>
+        <li>Se estudia por sus compuestos antioxidantes.</li>
+    </ul>
+
+    <h2>4. ¿Qué partes se utilizan?</h2>
+
+    <ul>
+        <li><b>Hojas:</b> Se utilizan en ensaladas e infusiones.</li>
+        <li><b>Raíz:</b> Se utiliza tradicionalmente para preparar bebidas.</li>
+        <li><b>Flores:</b> Se emplean en algunas preparaciones naturales.</li>
+    </ul>
+
+    <h2>5. ¿Dónde crece?</h2>
+
+    <p>
+        Esta planta crece en diferentes regiones del mundo. Se encuentra
+        principalmente en jardines, praderas, campos y lugares donde
+        hay suficiente luz solar.
+    </p>
+
+    <h2>6. Importancia medicinal</h2>
+
+    <p>
+        El diente de león es importante en la herbolaria tradicional.
+        Sin embargo, sus usos medicinales no sustituyen los tratamientos
+        médicos y todavía se necesita más investigación para confirmar
+        muchos de sus beneficios.
+    </p>
+
+    <h2>7. Cuidados y precauciones</h2>
+
+    <p>
+        Aunque es una planta natural, puede causar alergias o interactuar
+        con algunos medicamentos. No debe utilizarse como tratamiento
+        sin consultar a un profesional de la salud.
+    </p>
+
+    <h2>8. Conclusión</h2>
+
+    <p>
+        El diente de león es una planta interesante por sus características,
+        sus usos alimenticios y su importancia en la herbolaria tradicional.
+        Conocer sus propiedades nos ayuda a valorar la diversidad de las
+        plantas medicinales.
+    </p>
+
+</div>
+
+<footer>
+    <p><b>Proyecto de plantas medicinales 🌿</b></p>
+</footer>
+
+</body>
+</html>
+
+HTML
